@@ -126,8 +126,8 @@ window.LAPIQ_CONFIG = {
         nom: "Le Fall-in",
         sousTitre: "Podcast LAPIQ · Élever la formation",
         description: "Podcast de L’Association des pompiers instructeurs du Québec. Des instructeurs parlent formation, terrain, normes et jugement.",
-        image: "images/caserne85-fall-in.webp",
-        imageRepli: "images/caserne85-fall-in.jpg",
+        image: "images/caserne85-fall-in.svg",
+        imageRepli: "images/caserne85-fall-in.svg",
         url: "https://open.spotify.com/show/0FVQP3AETS2w5Bj4pL5IGN",
         embed: "https://open.spotify.com/embed/show/0FVQP3AETS2w5Bj4pL5IGN",
         liens: [
@@ -140,8 +140,8 @@ window.LAPIQ_CONFIG = {
         nom: "Caserne 85 — Astuces pour instructeurs",
         sousTitre: "Trucs pour instructeurs · LAPIQ",
         description: "Des petits vidéos et des animations pour agrémenter vos formations et pratiques en caserne.",
-        image: "images/caserne85-astuces.webp",
-        imageRepli: "images/caserne85-astuces.jpg",
+        image: "images/caserne85-astuces.svg",
+        imageRepli: "images/caserne85-astuces.svg",
         url: "https://open.spotify.com/show/3OOHBVdseJBelg9FoF28Ta",
         embed: "https://open.spotify.com/embed/show/3OOHBVdseJBelg9FoF28Ta",
         liens: [
