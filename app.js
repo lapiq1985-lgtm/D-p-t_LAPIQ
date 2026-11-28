@@ -442,7 +442,7 @@
     res.innerHTML = "";
     (cfg.reseaux || []).forEach(function (r) { res.appendChild(lienExterne(r.url, r.nom)); });
     if (cfg.groupeFacebook && cfg.groupeFacebook.url) {
-      res.appendChild(lienExterne(cfg.groupeFacebook.url, "Groupe Facebook"));
+      res.appendChild(lienExterne(cfg.groupeFacebook.url, cfg.groupeFacebook.lienPied || cfg.groupeFacebook.nom));
     }
 
     var soutien = document.getElementById("soutien");

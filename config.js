@@ -151,12 +151,12 @@ window.LAPIQ_CONFIG = {
     ]
   },
 
-  // Lien d’invitation fourni par Simon (27 nov. 2026). Le groupe est privé ;
-  // Facebook n’en affiche pas le nom sans connexion. Bouton volontairement explicite.
+  // Lien d’invitation fourni par Simon (27 nov. 2026). Nom confirmé le 28 nov. : « Le bureau des profs ».
   groupeFacebook: {
-    nom: "Groupe Facebook",
-    description: "Groupe privé de discussion pour échanger sur la formation, réservé aux membres et Followers de LAPIQ.",
-    bouton: "Rejoindre le groupe Facebook",
+    nom: "Groupe Facebook — Le bureau des profs",
+    description: "Le bureau des profs est le groupe privé de discussion pour échanger sur la formation, réservé aux membres et Followers de LAPIQ.",
+    bouton: "Rejoindre Le bureau des profs",
+    lienPied: "Le bureau des profs",
     url: "https://www.facebook.com/share/g/1EBSbuKUXz/?mibextid=wwXIfr"
   },
 
